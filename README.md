@@ -21,7 +21,21 @@ Everything runs on your computer. No GPU and no API key are needed.
 
 \* The interval does not contain zero, so this change is probably not chance.
 
-**Answers** of both systems have not been compared in an experiment yet.
+**Answers**, 8 test questions, all techniques, processor only:
+
+| Measure | Baseline | Advanced | Change | 95% interval |
+|---|---|---|---|---|
+| Context relevance | 29% | 20% | -9% | -26% to +0% |
+| Correct answers | 100% | 100% | +0% | +0% to +0% |
+| Answer faithfulness | 71% | 71% | +0% | +0% to +0% |
+| Answer relevance | 100% | 79% | -21% * | -43% to -7% |
+| Correct citations | 100% | 100% | +0% | +0% to +0% |
+| Right to answer or refuse | 100% | 100% | +0% | +0% to +0% |
+| Total response time | 11.33 s | 14.48 s | +3.15 s | -1.76 s to +9.71 s |
+
+\* The interval does not contain zero, so this change is probably not chance.
+
+With only 8 questions, one question changes a score by 12 points or more. Read this table as an indication.
 
 Details and the effect of each technique: [experiment report](docs/EXPERIMENT_REPORT.md).
 <!-- /results -->
@@ -95,7 +109,7 @@ Both systems use the same chunks, the same prompt, the same model and the same c
 pytest                                                 # no language model needed
 pytest -m ollama                                       # with the real model
 python -m ragapp.evaluation.experiment --retrieval-only
-python -m ragapp.evaluation.experiment --limit 15      # with answers
+python -m ragapp.evaluation.experiment --limit 8       # with answers
 python -m ragapp.evaluation.report                     # writes docs/EXPERIMENT_REPORT.md and the table above
 ```
 

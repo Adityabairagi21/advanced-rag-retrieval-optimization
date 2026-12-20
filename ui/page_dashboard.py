@@ -20,17 +20,19 @@ def show():
         column.metric(label, value, border=True)
 
     experiments = [e for e in page_experiments.all_experiments()]
-    full = next((e for e in experiments if "correct" in e["systems"]["baseline"]["summary"]), None)
+    full = next((e for e in experiments if "correct" in e["systems"]["baseline"]["summary"]), next(iter(experiments), None))
     st.subheader("Baseline and advanced system")
     if full:
         get = {s: full["systems"][s]["summary"] for s in ("baseline", "advanced")}
-        st.caption(f"Latest experiment with answers: {full['questions']} questions, {full['created'][:10]}. Measured on the sample documents.")
+        st.caption(f"Latest full experiment: {full['questions']} questions, {full['created'][:10]}. Measured on the sample documents.")
         names = [("recall", f"Recall@{full['top_k']}"), ("mrr", "MRR"), ("ndcg", f"nDCG@{full['top_k']}"), ("correct", "Correct answers")]
+        names = [n for n in names if get["baseline"].get(n[0]) is not None]
+        time, label = ("total_seconds", "Total response time (s)") if "total_seconds" in get["baseline"] else ("retrieval_seconds", "Search time (s)")
         left, right = st.columns([2.2, 1])
         with left:
             charts.compare([label for _, label in names], {s: [get[s][n] for n, _ in names] for s in get}, "dash_quality", top=1.12)
         with right:
-            charts.compare(["Total response time (s)"], {s: [get[s]["total_seconds"]] for s in get}, "dash_time", form=".1f", top=max(get[s]["total_seconds"] for s in get) * 1.2)
+            charts.compare([label], {s: [get[s][time]] for s in get}, "dash_time", form=".2f", top=max(get[s][time] for s in get) * 1.2)
     else:
         st.info("Run an experiment to compare both systems.")
 

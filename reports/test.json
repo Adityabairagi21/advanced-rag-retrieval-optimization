@@ -1,0 +1,737 @@
+{
+ "created": "2026-12-20T23:10:49",
+ "split": "test",
+ "questions": 8,
+ "top_k": 5,
+ "documents": 21,
+ "chunks": 95,
+ "settings": {
+  "llm_model": "qwen3:4b-instruct-2507-q4_K_M",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "device": "cpu",
+  "temperature": 0.0,
+  "chunk_size": 200,
+  "chunk_overlap": 40,
+  "top_k": 5,
+  "candidates": 30,
+  "rerank_pool": 20,
+  "dense_weight": 1.0,
+  "keyword_weight": 1.0,
+  "rrf_k": 60,
+  "contextual": true,
+  "hybrid": true,
+  "rerank": true,
+  "query_mode": "auto",
+  "neighbours": 1,
+  "verify_answers": true
+ },
+ "judge": {
+  "model": "cross-encoder/nli-deberta-v3-xsmall",
+  "pairs": 12,
+  "true_accepted": 10,
+  "false_rejected": 8
+ },
+ "systems": {
+  "baseline": {
+   "summary": {
+    "recall": 1.0,
+    "precision": 0.2,
+    "mrr": 0.8857,
+    "ndcg": 0.9124,
+    "context_relevance": 0.2857,
+    "correct": 1.0,
+    "faithfulness": 0.7143,
+    "answer_relevance": 1.0,
+    "citations": 1.0,
+    "refusal": 1.0,
+    "retrieval_seconds": 0.0159,
+    "total_seconds": 11.327
+   },
+   "rows": [
+    {
+     "id": "q67",
+     "type": "single",
+     "question": "How much is overtime paid on a public holiday?",
+     "status": "answered",
+     "answer": "Overtime is paid at 2 times the hourly rate on public holidays [1].",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 1.0,
+     "verdicts": [
+      [
+       "Overtime is paid at 2 times the hourly rate on public holidays .",
+       true
+      ]
+     ],
+     "context_relevance": 0.8,
+     "answer_relevance": 1.0,
+     "citations": 1.0,
+     "passages": [
+      "Employee_Handbook.pdf | Page 1, 2. Overtime",
+      "Employee_Handbook.pdf | Page 2, 3. Annual leave",
+      "Employee_Handbook.pdf | Page 1, 1. Working hours",
+      "Employee_Handbook.pdf | Page 4, 8. Learning budget",
+      "Employee_Handbook.pdf | Page 2, 4. Sick leave"
+     ],
+     "cited": [
+      "Employee_Handbook.pdf | Page 1, 2. Overtime"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.0099,
+     "generation_seconds": 17.99,
+     "total_seconds": 18.0
+    },
+    {
+     "id": "q77",
+     "type": "single",
+     "question": "After how many failed logins is an account locked?",
+     "status": "answered",
+     "answer": "An account is locked after 5 failed login attempts [1].",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 0.0,
+     "verdicts": [
+      [
+       "An account is locked after 5 failed login attempts .",
+       false
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 1.0,
+     "citations": 1.0,
+     "passages": [
+      "IT_Security_Policy.docx | IT Security Policy > Passwords",
+      "IT_Security_Policy.docx | IT Security Policy > Devices",
+      "IT_Security_Policy.docx | IT Security Policy > Security incidents",
+      "Employee_Handbook.pdf | Page 5, 10. Leaving the company",
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report > Problems"
+     ],
+     "cited": [
+      "IT_Security_Policy.docx | IT Security Policy > Passwords"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.0134,
+     "generation_seconds": 6.157,
+     "total_seconds": 6.17
+    },
+    {
+     "id": "q87",
+     "type": "single",
+     "question": "When is the fire alarm tested?",
+     "status": "answered",
+     "answer": "The fire alarm is tested on the first Monday of each month at 11:00 a.m. [1]",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 1.0,
+     "verdicts": [
+      [
+       "The fire alarm is tested on the first Monday of each month at 11:00 a.m .",
+       true
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 1.0,
+     "citations": 1.0,
+     "passages": [
+      "Plant_Operations_Guide.txt | 8. EMERGENCIES",
+      "Pressure_Test_Certificate_Scan.pdf | Page 1",
+      "IT_Security_Policy.docx | IT Security Policy",
+      "IT_Security_Policy.docx | IT Security Policy > Security incidents",
+      "Plant_Operations_Guide.txt | 4. CALIBRATION ROOM"
+     ],
+     "cited": [
+      "Plant_Operations_Guide.txt | 8. EMERGENCIES"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.0168,
+     "generation_seconds": 13.324,
+     "total_seconds": 13.341
+    },
+    {
+     "id": "q98",
+     "type": "partial",
+     "question": "How many inverters did the solar pilot have, and what brand were they?",
+     "status": "partial",
+     "answer": "The solar pilot had two string inverters [1]. The brand of the inverters is not stated in the sources.",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 1.0,
+     "verdicts": [
+      [
+       "The solar pilot had two string inverters .",
+       true
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 1.0,
+     "citations": 1.0,
+     "passages": [
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report > System",
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report > Problems",
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report",
+      "AquaSense_300_Manual.pdf | Page 2, Power",
+      "Quarterly_Review_Q1_2026.pptx | Slide 2, Production"
+     ],
+     "cited": [
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report > System"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.0155,
+     "generation_seconds": 11.135,
+     "total_seconds": 11.15
+    },
+    {
+     "id": "q108",
+     "type": "unanswerable",
+     "question": "What was the revenue of Meridian Instruments in 2025?",
+     "status": "refused",
+     "answer": "The documents do not contain an answer to this question. Related passages were found, but they do not state it.",
+     "correct": true,
+     "refusal": true,
+     "faithfulness": null,
+     "verdicts": [],
+     "context_relevance": null,
+     "answer_relevance": null,
+     "citations": null,
+     "passages": [
+      "Travel_Expense_Guide.txt | TRAVEL AND EXPENSE GUIDE",
+      "Price_List_2026.xlsx | Sheet Prices, rows 4-9",
+      "Onboarding_Guide.md | Onboarding Guide",
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report",
+      "Service_Contract.doc | Part 1"
+     ],
+     "cited": [],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.0225,
+     "generation_seconds": 15.005,
+     "total_seconds": 15.027
+    },
+    {
+     "id": "q139",
+     "type": "single",
+     "question": "How long is the warranty of the FlowMeter F20?",
+     "status": "answered",
+     "answer": "The warranty of the FlowMeter F20 is 24 months [1].",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 0.2,
+     "ndcg": 0.38685280723454163,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 1.0,
+     "verdicts": [
+      [
+       "The warranty of the FlowMeter F20 is 24 months .",
+       true
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 1.0,
+     "citations": 1.0,
+     "passages": [
+      "AquaSense_300_Manual.pdf | Page 4, Warranty",
+      "Old_Price_List_2024.xls | Sheet Prices 2024, rows 2-4",
+      "Pressure_Test_Certificate_Scan.pdf | Page 1",
+      "Service_Contract.doc | Part 1",
+      "FlowMeter_F20_Manual.pdf | Page 3, Warranty"
+     ],
+     "cited": [
+      "FlowMeter_F20_Manual.pdf | Page 3, Warranty"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.0147,
+     "generation_seconds": 10.191,
+     "total_seconds": 10.206
+    },
+    {
+     "id": "q150",
+     "type": "single",
+     "question": "How much is the inspection of a device that needs repair?",
+     "status": "answered",
+     "answer": "The inspection of a device that needs repair costs Rs 750 [1].",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 0.0,
+     "verdicts": [
+      [
+       "The inspection of a device that needs repair costs Rs 750 .",
+       false
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 1.0,
+     "citations": 1.0,
+     "passages": [
+      "Support_FAQ.html | Questions and Answers > Repairs > What does a repair cost?",
+      "Support_FAQ.html | Questions and Answers > Repairs > How do I send a device for repair?",
+      "FlowMeter_F20_Manual.pdf | Page 3, Warranty",
+      "FlowMeter_F40_Manual.pdf | Page 3, Warranty",
+      "Plant_Operations_Guide.txt | 6. MAINTENANCE"
+     ],
+     "cited": [
+      "Support_FAQ.html | Questions and Answers > Repairs > What does a repair cost?"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.0175,
+     "generation_seconds": 8.558,
+     "total_seconds": 8.575
+    },
+    {
+     "id": "q160",
+     "type": "single",
+     "question": "How long is the safety training for new colleagues?",
+     "status": "answered",
+     "answer": "The safety training for new colleagues takes 3 hours [1].",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 1.0,
+     "verdicts": [
+      [
+       "The safety training for new colleagues takes 3 hours .",
+       true
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 1.0,
+     "citations": 1.0,
+     "passages": [
+      "Onboarding_Guide.md | Onboarding Guide > First month",
+      "Installer_Training.ppt | Slide 1, Field training for installers",
+      "Plant_Operations_Guide.txt | 8. EMERGENCIES",
+      "Plant_Operations_Guide.txt | 2. SAFETY EQUIPMENT",
+      "Employee_Handbook.pdf | Page 3, 5. Probation"
+     ],
+     "cited": [
+      "Onboarding_Guide.md | Onboarding Guide > First month"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.0173,
+     "generation_seconds": 8.129,
+     "total_seconds": 8.147
+    }
+   ]
+  },
+  "advanced": {
+   "summary": {
+    "recall": 1.0,
+    "precision": 0.2,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "context_relevance": 0.2,
+    "correct": 1.0,
+    "faithfulness": 0.7143,
+    "answer_relevance": 0.7857,
+    "citations": 1.0,
+    "refusal": 1.0,
+    "retrieval_seconds": 1.1289,
+    "total_seconds": 14.4751
+   },
+   "rows": [
+    {
+     "id": "q67",
+     "type": "single",
+     "question": "How much is overtime paid on a public holiday?",
+     "status": "answered",
+     "answer": "Overtime on a public holiday is paid at 2 times the hourly rate [1].",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 1.0,
+     "verdicts": [
+      [
+       "Overtime on a public holiday is paid at 2 times the hourly rate .",
+       true
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 0.5,
+     "citations": 1.0,
+     "passages": [
+      "Employee_Handbook.pdf | Page 1, 2. Overtime",
+      "HR_Policy_2026.pdf | Page 3, F. Referral reward",
+      "Travel_Expense_Guide.txt | DAILY ALLOWANCE",
+      "Employee_Handbook.pdf | Page 4, 8. Learning budget",
+      "HR_Policy_2026.pdf | Page 2, D. Childcare support"
+     ],
+     "cited": [
+      "Employee_Handbook.pdf | Page 1, 2. Overtime"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.4689,
+     "generation_seconds": 12.966,
+     "total_seconds": 13.435
+    },
+    {
+     "id": "q77",
+     "type": "single",
+     "question": "After how many failed logins is an account locked?",
+     "status": "answered",
+     "answer": "An account is locked after 5 failed login attempts [1].",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 0.0,
+     "verdicts": [
+      [
+       "An account is locked after 5 failed login attempts .",
+       false
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 0.5,
+     "citations": 1.0,
+     "passages": [
+      "IT_Security_Policy.docx | IT Security Policy > Passwords",
+      "IT_Security_Policy.docx | IT Security Policy > Devices",
+      "IT_Security_Policy.docx | IT Security Policy > Backups",
+      "IT_Security_Policy.docx | IT Security Policy > Security incidents",
+      "Employee_Handbook.pdf | Page 5, 10. Leaving the company"
+     ],
+     "cited": [
+      "IT_Security_Policy.docx | IT Security Policy > Passwords"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.7268,
+     "generation_seconds": 15.036,
+     "total_seconds": 15.763
+    },
+    {
+     "id": "q87",
+     "type": "single",
+     "question": "When is the fire alarm tested?",
+     "status": "answered",
+     "answer": "The fire alarm is tested on the first Monday of each month at 11:00 a.m. [1].",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 1.0,
+     "verdicts": [
+      [
+       "The fire alarm is tested on the first Monday of each month at 11:00 a.m ..",
+       true
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 1.0,
+     "citations": 1.0,
+     "passages": [
+      "Plant_Operations_Guide.txt | 8. EMERGENCIES",
+      "Pressure_Test_Certificate_Scan.pdf | Page 1",
+      "Firmware_Releases.json | releases, items 1-5",
+      "Quarterly_Review_Q1_2026.pptx | Slide 2, Production",
+      "IT_Security_Policy.docx | IT Security Policy > Backups"
+     ],
+     "cited": [
+      "Plant_Operations_Guide.txt | 8. EMERGENCIES"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.4137,
+     "generation_seconds": 9.596,
+     "total_seconds": 10.01
+    },
+    {
+     "id": "q98",
+     "type": "partial",
+     "question": "How many inverters did the solar pilot have, and what brand were they?",
+     "status": "partial",
+     "answer": "The solar pilot had two inverters [1]. The brand of the inverters is not stated in the sources.",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 1.0,
+     "verdicts": [
+      [
+       "The solar pilot had two inverters .",
+       true
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 0.5,
+     "citations": 1.0,
+     "passages": [
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report > System",
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report > Problems",
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report",
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report > Results",
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report > Recommendation"
+     ],
+     "cited": [
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report > System"
+     ],
+     "kind": "complex",
+     "queries": [
+      "What is the exact number of inverters installed in the solar pilot project?",
+      "Which brand of inverters was used in the solar pilot project?"
+     ],
+     "retrieval_seconds": 5.6594,
+     "generation_seconds": 28.847,
+     "total_seconds": 34.506
+    },
+    {
+     "id": "q108",
+     "type": "unanswerable",
+     "question": "What was the revenue of Meridian Instruments in 2025?",
+     "status": "refused",
+     "answer": "The documents do not contain an answer to this question. Related passages were found, but they do not state it.",
+     "correct": true,
+     "refusal": true,
+     "faithfulness": null,
+     "verdicts": [],
+     "context_relevance": null,
+     "answer_relevance": null,
+     "citations": null,
+     "passages": [
+      "HR_Policy_2026.pdf | Page 1, A. Purpose",
+      "Solar_Pilot_Report.docx | Rooftop Solar Pilot: Final Report",
+      "Price_List_2026.xlsx | Sheet Prices, rows 4-9",
+      "Pressure_Test_Certificate_Scan.pdf | Page 1",
+      "Service_Contract.doc | Part 1"
+     ],
+     "cited": [],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.47,
+     "generation_seconds": 15.919,
+     "total_seconds": 16.389
+    },
+    {
+     "id": "q139",
+     "type": "single",
+     "question": "How long is the warranty of the FlowMeter F20?",
+     "status": "answered",
+     "answer": "The warranty of the FlowMeter F20 is 24 months [1].",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 1.0,
+     "verdicts": [
+      [
+       "The warranty of the FlowMeter F20 is 24 months .",
+       true
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 1.0,
+     "citations": 1.0,
+     "passages": [
+      "FlowMeter_F20_Manual.pdf | Page 3, Warranty",
+      "FlowMeter_F40_Manual.pdf | Page 3, Warranty",
+      "FlowMeter_F20_Manual.pdf | Page 2, Power",
+      "FlowMeter_F20_Manual.pdf | Page 3, Maintenance",
+      "FlowMeter_F20_Manual.pdf | Page 1, Technical data"
+     ],
+     "cited": [
+      "FlowMeter_F20_Manual.pdf | Page 3, Warranty"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.4433,
+     "generation_seconds": 8.958,
+     "total_seconds": 9.402
+    },
+    {
+     "id": "q150",
+     "type": "single",
+     "question": "How much is the inspection of a device that needs repair?",
+     "status": "answered",
+     "answer": "The inspection of a device that needs repair costs Rs 750 [1].",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 0.0,
+     "verdicts": [
+      [
+       "The inspection of a device that needs repair costs Rs 750 .",
+       false
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 1.0,
+     "citations": 1.0,
+     "passages": [
+      "Support_FAQ.html | Questions and Answers > Repairs > What does a repair cost?",
+      "Plant_Operations_Guide.txt | 6. MAINTENANCE",
+      "Support_FAQ.html | Questions and Answers > Repairs > How do I send a device for repair?",
+      "Installer_Training.ppt | Slide 2, Certificate",
+      "FlowMeter_F40_Manual.pdf | Page 3, Warranty"
+     ],
+     "cited": [
+      "Support_FAQ.html | Questions and Answers > Repairs > What does a repair cost?"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.4442,
+     "generation_seconds": 7.269,
+     "total_seconds": 7.713
+    },
+    {
+     "id": "q160",
+     "type": "single",
+     "question": "How long is the safety training for new colleagues?",
+     "status": "answered",
+     "answer": "The safety training for new colleagues takes 3 hours [1].",
+     "precision": 0.2,
+     "recall": 1.0,
+     "mrr": 1.0,
+     "ndcg": 1.0,
+     "correct": true,
+     "refusal": true,
+     "faithfulness": 1.0,
+     "verdicts": [
+      [
+       "The safety training for new colleagues takes 3 hours .",
+       true
+      ]
+     ],
+     "context_relevance": 0.2,
+     "answer_relevance": 1.0,
+     "citations": 1.0,
+     "passages": [
+      "Onboarding_Guide.md | Onboarding Guide > First month",
+      "HR_Policy_2026.pdf | Page 3, F. Referral reward",
+      "Installer_Training.ppt | Slide 2, Certificate",
+      "Employee_Handbook.pdf | Page 3, 5. Probation",
+      "Employee_Handbook.pdf | Page 4, 7. Remote work"
+     ],
+     "cited": [
+      "Onboarding_Guide.md | Onboarding Guide > First month"
+     ],
+     "kind": "simple",
+     "queries": [],
+     "retrieval_seconds": 0.4049,
+     "generation_seconds": 8.178,
+     "total_seconds": 8.583
+    }
+   ]
+  }
+ },
+ "difference": {
+  "recall": {
+   "change": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "pairs": 7
+  },
+  "precision": {
+   "change": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "pairs": 7
+  },
+  "mrr": {
+   "change": 0.1143,
+   "low": 0.0,
+   "high": 0.3429,
+   "pairs": 7
+  },
+  "ndcg": {
+   "change": 0.0876,
+   "low": 0.0,
+   "high": 0.2628,
+   "pairs": 7
+  },
+  "context_relevance": {
+   "change": -0.0857,
+   "low": -0.2571,
+   "high": 0.0,
+   "pairs": 7
+  },
+  "correct": {
+   "change": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "pairs": 8
+  },
+  "faithfulness": {
+   "change": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "pairs": 7
+  },
+  "answer_relevance": {
+   "change": -0.2143,
+   "low": -0.4286,
+   "high": -0.0714,
+   "pairs": 7
+  },
+  "citations": {
+   "change": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "pairs": 7
+  },
+  "refusal": {
+   "change": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "pairs": 8
+  },
+  "retrieval_seconds": {
+   "change": 1.1129,
+   "low": 0.4177,
+   "high": 2.4216,
+   "pairs": 8
+  },
+  "total_seconds": {
+   "change": 3.1481,
+   "low": -1.7566,
+   "high": 9.7117,
+   "pairs": 8
+  }
+ },
+ "seconds": 312.3
+}

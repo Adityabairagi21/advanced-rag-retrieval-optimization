@@ -25,7 +25,21 @@ All numbers were measured on 2026-12-20 and are written into this file by `pytho
 
 \* The interval does not contain zero, so this change is probably not chance.
 
-**Answers** of both systems have not been compared in an experiment yet.
+**Answers**, 8 test questions, all techniques, processor only:
+
+| Measure | Baseline | Advanced | Change | 95% interval |
+|---|---|---|---|---|
+| Context relevance | 29% | 20% | -9% | -26% to +0% |
+| Correct answers | 100% | 100% | +0% | +0% to +0% |
+| Answer faithfulness | 71% | 71% | +0% | +0% to +0% |
+| Answer relevance | 100% | 79% | -21% * | -43% to -7% |
+| Correct citations | 100% | 100% | +0% | +0% to +0% |
+| Right to answer or refuse | 100% | 100% | +0% | +0% to +0% |
+| Total response time | 11.33 s | 14.48 s | +3.15 s | -1.76 s to +9.71 s |
+
+\* The interval does not contain zero, so this change is probably not chance.
+
+With only 8 questions, one question changes a score by 12 points or more. Read this table as an indication.
 
 ## Effect of each technique
 
@@ -43,4 +57,19 @@ Query transformation was not measured on its own, because it needs the language 
 
 - **Retrieval.** Every question has quotes that must be in the retrieved chunks. Relevance is yes or no. Precision is low by design: most questions have one relevant chunk, and 5 are retrieved.
 - **Correct answers.** All expected facts are in the answer. If the documents have no answer, only a refusal is correct.
+- **Faithfulness.** A separate language inference model decides if the cited passages prove each sentence. On 12 true and 12 false control statements it accepted 10 true ones and rejected 8 false ones.
+- **Context relevance and answer relevance.** Judged by the same language model that writes the answers, so they are less independent.
 - **Difference.** The 95% interval comes from a bootstrap over the paired questions.
+
+## Every answer
+
+| Question | Baseline | Advanced |
+|---|---|---|
+| How much is overtime paid on a public holiday? | correct (answered) | correct (answered) |
+| After how many failed logins is an account locked? | correct (answered) | correct (answered) |
+| When is the fire alarm tested? | correct (answered) | correct (answered) |
+| How many inverters did the solar pilot have, and what brand were they? | correct (partial) | correct (partial) |
+| What was the revenue of Meridian Instruments in 2025? | correct (refused) | correct (refused) |
+| How long is the warranty of the FlowMeter F20? | correct (answered) | correct (answered) |
+| How much is the inspection of a device that needs repair? | correct (answered) | correct (answered) |
+| How long is the safety training for new colleagues? | correct (answered) | correct (answered) |
