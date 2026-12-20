@@ -1,0 +1,12 @@
+# Optional: runs Ollama in Docker when it is not installed on the computer. It uses only the processor.
+name: advanced-rag
+services:
+  ollama:
+    image: ollama/ollama:0.40.24
+    ports: ["127.0.0.1:11434:11434"]
+    volumes: ["ollama:/root/.ollama"]
+    environment:
+      OLLAMA_KEEP_ALIVE: 30m
+volumes:
+  ollama:
+    name: ${OLLAMA_VOLUME:-advanced_rag_ollama}

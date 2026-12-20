@@ -1,0 +1,48 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 200
+headless = true
+address = "127.0.0.1"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+font = "Inter, sans-serif"
+headingFont = "Inter, sans-serif"
+baseRadius = "0.6rem"
+baseFontSize = 15
+headingFontSizes = ["1.7rem", "1.25rem", "1.05rem"]
+headingFontWeights = [650, 620, 600]
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/inter-latin.woff2"
+weight = "100 900"
+
+[theme.light]
+primaryColor = "#1b64be"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f6f8"
+textColor = "#191919"
+borderColor = "#dfe2e7"
+linkColor = "#1b64be"
+
+[theme.light.sidebar]
+backgroundColor = "#f5f6f8"
+secondaryBackgroundColor = "#e9ecf0"
+
+[theme.dark]
+primaryColor = "#338ced"
+backgroundColor = "#121315"
+secondaryBackgroundColor = "#1c1e21"
+textColor = "#efefef"
+borderColor = "#303338"
+linkColor = "#6aabf1"
+
+[theme.dark.sidebar]
+backgroundColor = "#191b1e"
+secondaryBackgroundColor = "#25282c"

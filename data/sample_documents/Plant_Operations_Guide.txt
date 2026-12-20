@@ -1,0 +1,29 @@
+PLANT OPERATIONS GUIDE
+Meridian Instruments, Nashik Plant
+
+1. STARTING THE SHIFT
+The plant runs three shifts. The first shift starts at 6:00 a.m., the second at 2:00 p.m. and the third at 10:00 p.m. The shift leader arrives 20 minutes before the start and reads the handover book. Open problems from the last shift are discussed at the board next to line 2. Every operator checks the guards, the emergency stop and the air pressure of the machine before it is switched on. The air pressure must be between 5.5 and 6.5 bar. A machine with a missing guard is not started, and the shift leader is told at once.
+
+2. SAFETY EQUIPMENT
+Safety shoes and glasses are worn everywhere on the shop floor. Hearing protection is required in the press area, where the noise level reaches 88 decibels. Cut-resistant gloves are used when handling sheet metal, but never near rotating tools. Long hair is tied back. Visitors receive a yellow vest and stay with their host. Worn equipment is replaced free of charge at the store, which is open from 7:00 a.m. to 4:00 p.m.
+
+3. SENSOR ASSEMBLY
+The housing of each sensor is cleaned with isopropyl alcohol and dried for 10 minutes. The O-ring is greased lightly and placed in the groove without twisting it. The cover is closed with four screws, which are tightened crosswise to 1.2 newton metres. After assembly, every housing is tested in the pressure tank at 1.5 bar for 15 minutes. A housing that loses more than 0.02 bar is opened and gets a new O-ring. A housing that fails twice is marked red and sent to the quality team.
+
+4. CALIBRATION ROOM
+The calibration room is kept at 23 degrees with a tolerance of 1 degree, and at a humidity below 55 percent. Sensors rest in the room for at least 4 hours before they are calibrated. The reference thermometer is sent to an accredited laboratory once a year. Results are stored in the calibration database for 10 years. A sensor that is outside the limits is adjusted once. If it fails again, the electronics board is replaced.
+
+5. PACKING AND STORAGE
+Finished sensors are packed in antistatic bags with two sachets of drying agent. A box holds 12 sensors and weighs about 9 kilograms. Boxes are stacked no more than five high. The finished goods store works on the principle of first in, first out. Goods that have been in the store for more than 180 days are inspected again before they are sent. Lithium batteries are packed separately and stored in the fireproof cabinet in hall C.
+
+6. MAINTENANCE
+Operators clean their machine at the end of every shift. The maintenance team greases the presses every Monday and changes the filters of the compressor every 3 months. The conveyor belts are inspected every 6 months. Spare parts with a delivery time of more than 4 weeks are kept in stock. A breakdown is reported on extension 2250. If a repair takes longer than 2 hours, the shift leader informs the production manager and moves the operators to another line.
+
+7. WASTE AND ENVIRONMENT
+Metal scrap is collected in the blue containers and sold every two weeks. Used solvent goes into the red drums behind hall B. A drum is never filled above 90 percent. Electronic waste is collected by a licensed company on the first Thursday of each month. Water from the test tank is checked for oil before it is released. The oil content must be below 10 milligrams per litre.
+
+8. EMERGENCIES
+The fire alarm is tested on the first Monday of each month at 11:00 a.m. When the alarm sounds at any other time, everyone leaves by the nearest exit and goes to the assembly point at the east gate. Lifts are not used. The shift leader counts the team with the attendance list. First aid boxes are placed at lines 1 and 3 and in the canteen. Each shift has at least two trained first aiders, who wear a green badge. Accidents are recorded in the accident book on the same day, even if nobody was hurt.
+
+9. ENERGY
+Compressed air is the most expensive form of energy in the plant. Leaks are marked with an orange tag and repaired within 5 days. The lights in the warehouse switch off after 8 minutes without movement. The ovens are switched to 80 degrees during breaks and to zero at the end of the last shift. The energy team publishes the consumption of each hall on the tenth of every month.

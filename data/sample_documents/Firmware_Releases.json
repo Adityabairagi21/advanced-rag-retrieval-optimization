@@ -1,0 +1,54 @@
+{
+  "title": "Firmware Release Notes",
+  "publisher": "Device Software Team",
+  "releases": [
+    {
+      "device": "FlowMeter F20",
+      "version": "1.4.2",
+      "date": "2025-11-05",
+      "changes": [
+        "The total volume is saved every hour",
+        "Faster start of the display"
+      ]
+    },
+    {
+      "device": "FlowMeter F20",
+      "version": "1.5.0",
+      "date": "2026-02-18",
+      "changes": [
+        "New leak alarm after 24 hours of constant flow"
+      ]
+    },
+    {
+      "device": "FlowMeter F40",
+      "version": "3.0.1",
+      "date": "2025-10-12",
+      "changes": [
+        "Fixed a wrong H2 message after a restart"
+      ]
+    },
+    {
+      "device": "FlowMeter F40",
+      "version": "3.1.0",
+      "date": "2026-03-09",
+      "changes": [
+        "Modbus TCP support",
+        "The measuring interval can be set to 1 second"
+      ]
+    },
+    {
+      "device": "AquaLink app",
+      "version": "5.2",
+      "date": "2026-01-20",
+      "changes": [
+        "Export of readings as CSV",
+        "Dark mode"
+      ]
+    }
+  ],
+  "update_rules": {
+    "who": "Only trained service engineers update a FlowMeter F40",
+    "duration": "An update takes about 8 minutes",
+    "power": "Do not switch off the device during an update"
+  }
+}

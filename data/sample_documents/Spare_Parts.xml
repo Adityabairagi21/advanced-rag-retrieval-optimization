@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogue title="Spare Parts Catalogue" valid_from="2026-01-01">
+  <part number="SP-1104"><name>Display cover</name><fits>FlowMeter F20</fits><price currency="INR">420</price><stock>180</stock></part>
+  <part number="SP-1109"><name>Battery holder</name><fits>FlowMeter F20</fits><price currency="INR">260</price><stock>75</stock></part>
+  <part number="SP-2201"><name>Display cover</name><fits>FlowMeter F40</fits><price currency="INR">890</price><stock>42</stock></part>
+  <part number="SP-2207"><name>Flange seal set</name><fits>FlowMeter F40</fits><price currency="INR">1350</price><stock>64</stock></part>
+  <part number="SP-2215"><name>Power board</name><fits>FlowMeter F40</fits><price currency="INR">5600</price><stock>9</stock></part>
+</catalogue>
